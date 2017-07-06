@@ -4,7 +4,7 @@ Bem vindo a wiki do projeto plataforma-lop! Este projeto tem como finalidade ini
 
 O projeto é open-source e utiliza diversas tecnologias open-source em sua implementação. Toda contribuição é bem vinda. Seguem links que serão úteis se você deseja contribuir de alguma forma para o projeto.
 
-* [Como contribuir - Instruções para rodar o projeto no seu computador](https://github.com/lar-ect/plataforma-lop/wiki/como-contribuir)
+* [Como contribuir - Instruções para rodar o projeto no seu computador](https://github.com/lar-ect/plataforma-lop/wiki/Como-contribuir)
 * Principais tecnologias utilizadas e estrutura geral do projeto
 * Links adicionais
 
