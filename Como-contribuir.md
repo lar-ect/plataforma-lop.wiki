@@ -30,7 +30,7 @@ $ npm run dev
 
 Diversas outras mensagens serão exibidas no terminal, mas já podemos abrir a url <a target="_blank" href="http://localhost:8080">http://localhost:8080</a> no navegador que o projeto já estará rodando.
 
-Estamos utilizando o [express](http://expressjs.com/) como web framework para rodar o servidor e o [webpack](https://webpack.js.org/) como bundler para nossos arquivos estáticos. Para saber mais sobre as tecnologias utilizadas, visite a página da wiki sobre [tecnologias do projeto](https://github.com/lar-ect/plataforma-lop/wiki/Tecnologias-utilizadas)
+Estamos utilizando o [express](http://expressjs.com/) como web framework para rodar o servidor e o [webpack](https://webpack.js.org/) como bundler para nossos arquivos estáticos. Para saber mais sobre as tecnologias utilizadas, visite a página da wiki sobre **[tecnologias do projeto](https://github.com/lar-ect/plataforma-lop/wiki/Tecnologias-utilizadas)**
 
 
 
