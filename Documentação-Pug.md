@@ -7,7 +7,7 @@ app.set('views', path.join(__dirname, 'views')); // Essa é a pasta onde deixamo
 app.set('view engine', 'pug'); // Aqui dizemos ao express que queremos o pug como view engine
 ```
 
-Podemos então definir uma rota no express que passará informações para um arquivo pug da seguinte forma:
+Podemos então definir uma rota no express que passará um objeto javascript como informação disponível para o arquivo *.pug* da seguinte forma:
 ```javascript
 app.get('/', function (req, res) {
   res.render('index', {
@@ -27,7 +27,7 @@ html
     h2 Bem vindo #{usuarioAtual}!
 ```
 
-No arquivo .pug, podemos utilizamos as variáveis `titulo` e `usuarioAtual` passadas pela função de rota do express, e teremos o seguinte código HTML como resultado:
+No arquivo *.pug*, podemos utilizamos as variáveis `titulo` e `usuarioAtual` passadas pela função de rota do express, e teremos o seguinte código HTML como resultado:
 ```html
 <!DOCTYPE html>
 <html lang="en">
