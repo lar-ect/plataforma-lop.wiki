@@ -6,6 +6,9 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 - **Pré processar o código enviado pelos usuários utilizando uma AST para fins de pesquisa**
 - [AST Explorer](https://astexplorer.net/) - Gera AST's a partir de um código informado. Várias opções de parsers disponíveis
+- Tutoriais e Artigos
+  - [Parsing and modifying Javascript code with esprima and escodegen](http://www.mattzeunert.com/2013/12/30/parsing-and-modifying-Javascript-code-with-esprima-and-escodegen.html)
+  - [Using recast to manipulate javascript code with an abstract syntax tree](http://raathigesh.com/using-abstract-syntax-tree-to-manipulate-code/)
 - Bibliotecas
   - [Esprima](http://esprima.readthedocs.io/en/4.0/index.html)
   - [escodegen](https://github.com/estools/escodegen)
