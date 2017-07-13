@@ -7,8 +7,8 @@
   - NodeJS
   - Bibliotecas
     - Core 👈
-      - [Express](https://github.com/lar-ect/plataforma-lop/wiki/Documenta%C3%A7%C3%A3o-Express)
-      - [Pug](https://github.com/lar-ect/plataforma-lop/wiki/Documenta%C3%A7%C3%A3o-Pug)
+      - [Express](https://github.com/lar-ect/plataforma-lop/wiki/Documentação-Express)
+      - [Pug](https://github.com/lar-ect/plataforma-lop/wiki/Documentação-Pug)
     - 👀
       - Webpack
-- Referências para desenvolvimento
+- [Referências para desenvolvimento](https://github.com/lar-ect/plataforma-lop/wiki/Referências-para-desenvolvimento)
