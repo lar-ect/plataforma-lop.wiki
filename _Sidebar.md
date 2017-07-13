@@ -11,3 +11,4 @@
       - [Pug](https://github.com/lar-ect/plataforma-lop/wiki/Documenta%C3%A7%C3%A3o-Pug)
     - 👀
       - Webpack
+- Referências para desenvolvimento
