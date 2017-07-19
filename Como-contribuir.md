@@ -30,11 +30,14 @@ Crie um novo arquivo com o nome `variables.env` e copie as informações do arqu
 NODE_ENV=development
 DATABASE=mongodb://user:pass@host.com:port/database
 PORT=8080
-SECRET=snickers
-KEY=sweetsesh
+SECRET=chave
+KEY=secreta
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+GITHUB_CALLBACK_URL=
 ```
 
-As linhas `SECRET` e `KEY` são utilizadas para o gerenciamento de sessões e autenticação do nosso servidor, e podem conter qualquer valor enquanto estivermos em desenvolvimento. Ao colocar o sistema em produção, deve-se atentar para mudar os valores das chaves.
+As linhas `SECRET` e `KEY` são utilizadas para o gerenciamento de sessões e autenticação do servidor, e podem conter qualquer valor enquanto estivermos em desenvolvimento. Ao colocar o sistema em produção, deve-se atentar para mudar os valores dessas variáveis.
 
 Em seguida, precisamos atentar para a linha `DATABASE`. O projeto utiliza **MongoDB** como banco de dados para armazenar as informações e para isso precisamos fornecer uma url de conexão com uma instância do Mongo.
 
