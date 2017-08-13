@@ -2,6 +2,10 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ***
 
+### NodeJS, Express, MongoDB
+- [Awesome Nodejs Projects](https://github.com/sqreen/awesome-nodejs-projects)
+- [Boilerplate para aplicações Node](https://github.com/sahat/hackathon-starter)
+
 ### AST
 
 - **Pré processar o código enviado pelos usuários utilizando uma AST para fins de pesquisa**
