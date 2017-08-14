@@ -7,3 +7,4 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ### Logs
 - [Rotina de backup de logs](https://github.com/pm2-hive/pm2-logrotate)
+- [Biblioteca de logs](https://github.com/winstonjs/winston)
