@@ -4,3 +4,6 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ### MongoDB
 - [Rotina de backup](https://coderwall.com/p/hdmmnq/easy-automatic-nightly-backups-for-mongodb)
+
+### Logs
+- [Rotina de backup de logs](https://github.com/pm2-hive/pm2-logrotate)
