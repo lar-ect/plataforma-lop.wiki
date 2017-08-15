@@ -1,7 +1,7 @@
 #### Plataforma LoP
 
 - [Início](https://github.com/lar-ect/plataforma-lop/wiki)
-- [Uso do sistema]()
+- [Uso do sistema](https://github.com/lar-ect/plataforma-lop/wiki/Uso-do-sistema)
 - [Como contribuir](https://github.com/lar-ect/plataforma-lop/wiki/Como-contribuir)
 - [Tecnologias utilizadas](https://github.com/lar-ect/plataforma-lop/wiki/Tecnologias-utilizadas)
   - Javascript ES6/ES2015
