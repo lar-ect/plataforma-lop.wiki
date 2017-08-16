@@ -2,9 +2,12 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ***
 
-### NodeJS, Express, MongoDB
+### NodeJS
 - [Awesome Nodejs Projects](https://github.com/sqreen/awesome-nodejs-projects)
 - [Boilerplate para aplicações Node](https://github.com/sahat/hackathon-starter)
+
+### Express
+- [express-mongoose-docs](https://github.com/nabeel-ahmad/express-mongoose-docs) - Gera documentação de rotas automagicamente
 
 ### AST
 
