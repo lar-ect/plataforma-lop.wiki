@@ -2,7 +2,7 @@
 [![travis-ci](https://img.shields.io/travis/lar-ect/plataforma-lop.svg)](https://travis-ci.org/)
 [![code coverage](https://img.shields.io/codecov/c/github/lar-ect/plataforma-lop.svg)](https://codecov.io/github/lar-ect/plataforma-lop)
 
-Bem vindo a Wiki do projeto **plataforma-lop**! 🎉🎉
+Bem vindo à Wiki do projeto **plataforma-lop**! 🎉🎉
 
 Este projeto tem como finalidade inicial gerenciar exercícios, automatizar a correção e gerar dados referentes ao desempenho dos alunos das turmas iniciais de programação do curso de Ciências e Tecnologia da UFRN.
 
