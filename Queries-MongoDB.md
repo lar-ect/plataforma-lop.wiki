@@ -11,5 +11,12 @@ db.getCollection('submissoes').aggregate([
             quantidade: { $sum: 1 }
         }
     }
-])t
+])
+```
+
+#### Identificando questões de uma determinada lista pelo enunciado começando com `[LX` onde X é o número da lista
+```javascript
+db.getCollection('questoes').find({
+    enunciado: { $regex: /^\[L2/m }
+})
 ```
