@@ -2,6 +2,7 @@
 
 - [Início](https://github.com/lar-ect/plataforma-lop/wiki)
 - [Uso do sistema](https://github.com/lar-ect/plataforma-lop/wiki/Uso-do-sistema)
+- [Cadastro de Questões](https://github.com/lar-ect/plataforma-lop/wiki/Cadastro-de-Quest%C3%B5es)
 - [Como contribuir](https://github.com/lar-ect/plataforma-lop/wiki/Como-contribuir)
 - [Tecnologias utilizadas](https://github.com/lar-ect/plataforma-lop/wiki/Tecnologias-utilizadas)
   - Javascript ES6/ES2015
