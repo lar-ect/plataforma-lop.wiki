@@ -20,3 +20,13 @@ db.getCollection('questoes').find({
     enunciado: { $regex: /^\[L2/m }
 })
 ```
+
+#### Remover `\r\n` de todos os enunciados de questões de uma determinada lista
+```javascript
+db.getCollection('questoes').find({
+    enunciado: { $regex: /^\[L2/m }
+}).forEach(function(doc) {
+    doc.enunciado = doc.enunciado.replace('\r\n', ' ')
+    db.questoes.update({ _id: doc._id }, { $set: { enunciado: doc.enunciado }})
+})
+```
