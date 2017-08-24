@@ -30,3 +30,32 @@ db.getCollection('questoes').find({
     db.questoes.update({ _id: doc._id }, { $set: { enunciado: doc.enunciado }})
 })
 ```
+
+#### Submissões de uma certa questão com aluno e questão incluídos
+```javascript
+db.getCollection('submissoes').aggregate([
+    {
+        $lookup: {
+            from: 'questoes',
+            localField: 'questao', 
+            foreignField: '_id',
+            as: 'questao'
+        }
+    },
+    { $unwind: '$questao' },
+    {
+        $match: {
+            'questao.titulo': 'Um ponto em um retângulo'
+        }
+    },
+    {
+        $lookup: {
+            from: 'users',
+            localField: 'user',
+            foreignField: '_id',
+            as: 'user'
+        }
+    },
+    { $unwind: '$user' }
+])
+```
