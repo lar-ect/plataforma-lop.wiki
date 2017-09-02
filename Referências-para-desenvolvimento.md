@@ -2,6 +2,9 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ***
 
+### Validação
+- [Validação de Strings](https://github.com/chriso/validator.js) - Biblioteca validator.js
+
 ### NodeJS
 - [Awesome Nodejs Projects](https://github.com/sqreen/awesome-nodejs-projects)
 - [Boilerplate para aplicações Node](https://github.com/sahat/hackathon-starter)
