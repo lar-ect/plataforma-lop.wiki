@@ -4,6 +4,7 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ### Validação
 - [Validação de Strings](https://github.com/chriso/validator.js) - Biblioteca validator.js
+- [Middleware de validação](https://github.com/ctavan/express-validator)
 
 ### NodeJS
 - [Awesome Nodejs Projects](https://github.com/sqreen/awesome-nodejs-projects)
