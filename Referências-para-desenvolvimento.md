@@ -2,6 +2,9 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ***
 
+### [Bulma](http://bulma.io/)
+- [Temas para o bulma](https://github.com/jenil/bulmaswatch)
+
 ### Validação
 - [Validação de Strings](https://github.com/chriso/validator.js) - Biblioteca validator.js
 - [Middleware de validação](https://github.com/ctavan/express-validator)
