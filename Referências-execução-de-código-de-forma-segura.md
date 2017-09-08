@@ -10,6 +10,7 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 - [how to create a lightweight c code sandbox](https://stackoverflow.com/questions/980170/how-to-create-a-lightweight-c-code-sandbox)
 
 ### Javascript
-- [Thread no stackoverflow](https://stackoverflow.com/questions/22506026/how-to-safely-run-user-supplied-javascript-code-inside-the-browser)
-- [Tornando webworkers seguros](https://stackoverflow.com/questions/10653809/making-webworkers-a-safe-environment?noredirect=1&lq=1)
+- [Como rodar javascript de forma segura no client (SO)](https://stackoverflow.com/questions/22506026/how-to-safely-run-user-supplied-javascript-code-inside-the-browser)
+- [Tornando WebWorkers seguros](https://stackoverflow.com/questions/10653809/making-webworkers-a-safe-environment?noredirect=1&lq=1)
+- [Exemplo de Worker no mesmo arquivo](http://jsfiddle.net/2d8Ke/5/)
 - [vm2 - Utilizado pelo sistema](https://github.com/patriksimek/vm2)
