@@ -11,6 +11,7 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ### Javascript
 - [Como rodar javascript de forma segura no client (SO)](https://stackoverflow.com/questions/22506026/how-to-safely-run-user-supplied-javascript-code-inside-the-browser)
+- [Tutorial WebWorker](https://www.softfluent.com/blog/dev/Executing-untrusted-JavaScript-code-in-a-browser)
 - [Tornando WebWorkers seguros](https://stackoverflow.com/questions/10653809/making-webworkers-a-safe-environment?noredirect=1&lq=1)
 - [Exemplo de Worker no mesmo arquivo](http://jsfiddle.net/2d8Ke/5/)
 - [vm2 - Utilizado pelo sistema](https://github.com/patriksimek/vm2)
