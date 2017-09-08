@@ -10,4 +10,5 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 - [how to create a lightweight c code sandbox](https://stackoverflow.com/questions/980170/how-to-create-a-lightweight-c-code-sandbox)
 
 ### Javascript
+- [Thread no stackoverflow](https://stackoverflow.com/questions/22506026/how-to-safely-run-user-supplied-javascript-code-inside-the-browser)
 - [vm2 - Utilizado pelo sistema](https://github.com/patriksimek/vm2)
