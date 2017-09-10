@@ -2,6 +2,9 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ***
 
+### Divulgação
+- [Campanhas customizadas com google analytics](https://support.google.com/analytics/answer/1033863?hl=en&ref_topic=1032998)
+
 ### [Bulma](http://bulma.io/)
 - [Temas para o bulma](https://github.com/jenil/bulmaswatch)
 
