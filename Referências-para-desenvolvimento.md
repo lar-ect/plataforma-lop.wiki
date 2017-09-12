@@ -3,7 +3,7 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 ***
 
 ### Tutoriais
-- [http://www.thegreatcodeadventure.com/real-time-react-with-socket-io-building-a-pair-programming-app/](http://www.thegreatcodeadventure.com/real-time-react-with-socket-io-building-a-pair-programming-app/)
+- [Pair programming em tempo real, editor com React e Socket.io](http://www.thegreatcodeadventure.com/real-time-react-with-socket-io-building-a-pair-programming-app/)
 
 ### Libs
 - [ShowdownJS - Renderizar markdown](https://github.com/showdownjs/showdown)
