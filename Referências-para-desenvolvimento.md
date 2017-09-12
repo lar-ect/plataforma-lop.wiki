@@ -7,6 +7,8 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ### Libs
 - [ShowdownJS - Renderizar markdown](https://github.com/showdownjs/showdown)
+- [Schedule jobs](https://github.com/node-schedule/node-schedule)
+- [Encontrar qual instância é o master do cluster pm2](https://github.com/mattpker/node-is-master)
 
 ### Divulgação
 - [Campanhas customizadas com google analytics](https://support.google.com/analytics/answer/1033863?hl=en&ref_topic=1032998)
