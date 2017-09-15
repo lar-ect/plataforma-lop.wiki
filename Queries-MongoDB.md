@@ -14,6 +14,26 @@ db.getCollection('submissoes').aggregate([
 ])
 ```
 
+#### Recuperando submissões por prova por aluno informando o id da prova
+```
+const submissoes = await SubmissaoProva.aggregate([
+		{ $match: { prova: prova._id } },
+		{ $group: {
+			_id: '$user._id',
+			submissoes: { $push: '$$CURRENT' },
+			user: { $push: '$user' }
+		} },
+		{ $unwind: '$user' },
+		{ $lookup: {
+			from: 'users',
+			localField: 'user',
+			foreignField: '_id',
+			as: 'user'
+		}},
+		{ $unwind: '$user' }
+	]);
+```
+
 #### Identificando questões de uma determinada lista pelo enunciado começando com `[LX` onde X é o número da lista
 ```javascript
 db.getCollection('questoes').find({
