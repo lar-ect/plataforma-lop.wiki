@@ -15,8 +15,8 @@ db.getCollection('submissoes').aggregate([
 ```
 
 #### Recuperando submissões por prova por aluno informando o id da prova
-```
-const submissoes = await SubmissaoProva.aggregate([
+```javascript
+db.getCollection('submissoesProva').aggregate([
 		{ $match: { prova: prova._id } },
 		{ $group: {
 			_id: '$user._id',
