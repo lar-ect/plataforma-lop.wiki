@@ -4,6 +4,7 @@ Aqui serão adicionados links de referência para artigos, tutoriais, biblioteca
 
 ### Geral
 - [isolate](https://github.com/cms-dev/isolate)
+- [Segurança na web](https://www.html5rocks.com/en/tutorials/security/content-security-policy/)
 
 ### C/C++
 - [codepad](http://codepad.org/about)
