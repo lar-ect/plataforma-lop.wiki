@@ -56,19 +56,17 @@ Como extra, recomendo o [Robo 3T](https://robomongo.org/) para acessar o banco e
 
 ### Rodando o projeto
 
-Em seguida, já estamos aptos a rodar o projeto e fazer modificações no mesmo utilizando o comando `npm run dev`:
+Em seguida, já estamos aptos a rodar o projeto e fazer modificações no mesmo utilizando o comando `npm start`:
 
 ```
-$ npm run dev
-[📦] Webpack is watching the files…
-[💻] Servidor rodando na porta: 8080
-
+$ npm start
+Servidor rodando na porta: 8080
 ...
 ```
 
-Diversas outras mensagens serão exibidas no terminal, mas já podemos abrir a url <a target="_blank" href="http://localhost:8080">http://localhost:8080</a> no navegador que o projeto vai estar rodando.
+Algumas outras mensagens serão exibidas no terminal, mas já podemos abrir a url <a target="_blank" href="http://localhost:8080">http://localhost:8080</a> no navegador que o projeto vai estar rodando.
 
-Estamos utilizando o **Express** como web framework para rodar o servidor e o **webpack* como bundler para nossos arquivos estáticos. Para saber mais sobre as tecnologias utilizadas, visite a página da wiki sobre **[tecnologias do projeto](https://github.com/lar-ect/plataforma-lop/wiki/Tecnologias-utilizadas)**
+Para saber mais sobre as tecnologias utilizadas, visite a página da wiki sobre **[tecnologias do projeto](https://github.com/lar-ect/plataforma-lop/wiki/Tecnologias-utilizadas)**
 
 
 
