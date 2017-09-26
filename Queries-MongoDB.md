@@ -14,6 +14,19 @@ db.getCollection('submissoes').aggregate([
 ])
 ```
 
+### Recuperando submissões por questão por aluno com a maior porcentagem de acerto das submissões
+```javascript
+db.getCollection('submissoes').aggregate([
+	{ $match: { user: ObjectId("5991e8a50be9d42f2f68b988") } },
+	{ $group: {
+		_id: '$questao',
+		submissoes: { $push: '$$CURRENT' },
+		user: { $first: '$user' },
+		acerto: { $max: '$$CURRENT.porcentagemAcerto' }
+	}}
+]);
+```
+
 #### Recuperando submissões por prova por aluno informando o id da prova
 ```javascript
 db.getCollection('submissoesProva').aggregate([
