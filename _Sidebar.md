@@ -19,3 +19,4 @@
 - [Referências execução de código de forma segura](https://github.com/lar-ect/plataforma-lop/wiki/Referências-execução-de-código-de-forma-segura)
 - [Queries MongoDB](https://github.com/lar-ect/plataforma-lop/wiki/Queries-MongoDB)
 - [Feedback positivo dos usuários](https://github.com/lar-ect/plataforma-lop/wiki/Feedback-positivo-dos-usuários)
+- [Logos para o projeto](https://thenounproject.com/search/?q=programming)
