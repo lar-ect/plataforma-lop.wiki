@@ -28,13 +28,16 @@ Crie um novo arquivo com o nome `variables.env` e copie as informações do arqu
 
 ```
 NODE_ENV=development
-DATABASE=mongodb://user:pass@host.com:port/database
-PORT=8080
+DATABASE=mongodb://localhost:27017/lop_db
+PORT=3000
 SECRET=chave
 KEY=secreta
+POSTMARK_TOKEN=XXXX
 GITHUB_CLIENT_ID=
 GITHUB_CLIENT_SECRET=
-GITHUB_CALLBACK_URL=
+GITHUB_CALLBACK_URL=http://localhost:8080/auth/github/callback
+SIGAA_CLIENT_ID=
+SIGAA_CLIENT_SECRET=
 ```
 
 As linhas `SECRET` e `KEY` são utilizadas para o gerenciamento de sessões e autenticação do servidor, e podem conter qualquer valor enquanto estivermos em desenvolvimento. Ao colocar o sistema em produção, deve-se atentar para mudar os valores dessas variáveis.
