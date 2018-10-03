@@ -14,6 +14,7 @@
     - 👀
       - Webpack
 - Estrutura do Projeto
+- [Atualização do sistema](https://github.com/lar-ect/plataforma-lop/wiki/Atualizando-o-sistema-em-produ%C3%A7%C3%A3o)
 - [Referências para desenvolvimento](https://github.com/lar-ect/plataforma-lop/wiki/Referências-para-desenvolvimento)
 - [Referências servidor](https://github.com/lar-ect/plataforma-lop/wiki/Referências-para-servidor)
 - [Referências execução de código de forma segura](https://github.com/lar-ect/plataforma-lop/wiki/Referências-execução-de-código-de-forma-segura)
