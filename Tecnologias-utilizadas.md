@@ -8,4 +8,8 @@ Este projeto utiliza **Node** para programar em Javascript no servidor. Com isso
   * 👀
     * Webpack
 
+A plataforma utiliza a biblioteca vm2 para executar código JavaScript. Para alternativas, ver:
+
+https://github.com/laverdet/isolated-vm#alternatives
+
 
